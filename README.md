@@ -1,3 +1,5 @@
+https://github.com/walnuts1018/health-connect に移行しました
+
 # Fitbit Manager
 ![Go Tests](https://github.com/walnuts1018/fitbit-manager/actions/workflows/go-test.yaml/badge.svg)
 [![Code Coverage](https://img.shields.io/codecov/c/github/walnuts1018/fitbit-manager/master.svg)](https://codecov.io/github/walnuts1018/fitbit-manager?branch=master)
